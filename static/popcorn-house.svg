@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" role="img" aria-label="Popcorn house">
+  <defs>
+    <linearGradient id="roof" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#ff9f9f" />
+      <stop offset="1" stop-color="#ff6b6b" />
+    </linearGradient>
+    <linearGradient id="wall" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#fffdf2" />
+      <stop offset="1" stop-color="#ffeab0" />
+    </linearGradient>
+  </defs>
+  <rect width="420" height="420" fill="none" />
+  <g transform="translate(60 40)">
+    <circle cx="70" cy="38" r="26" fill="#f8e27c" stroke="#1f1a17" stroke-width="4" />
+    <circle cx="118" cy="28" r="24" fill="#ffeab0" stroke="#1f1a17" stroke-width="4" />
+    <circle cx="164" cy="38" r="26" fill="#fffdf2" stroke="#1f1a17" stroke-width="4" />
+    <circle cx="210" cy="24" r="22" fill="#f8e27c" stroke="#1f1a17" stroke-width="4" />
+    <circle cx="244" cy="46" r="26" fill="#fff6d9" stroke="#1f1a17" stroke-width="4" />
+
+    <path d="M40 110L150 30l110 80v26H40z" fill="url(#roof)" stroke="#1f1a17" stroke-width="5" />
+    <path d="M258 120C300 150 310 190 304 230C298 268 318 302 350 320" fill="none" stroke="#1f1a17" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M258 120C300 150 310 190 304 230C298 268 318 302 350 320" fill="none" stroke="#4ecdc4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="352" cy="322" r="8" fill="#b8f2e6" stroke="#1f1a17" stroke-width="3" />
+
+    <rect x="60" y="136" width="240" height="190" rx="18" fill="url(#wall)" stroke="#1f1a17" stroke-width="5" />
+
+    <rect x="88" y="162" width="54" height="54" rx="10" fill="#b8f2e6" stroke="#1f1a17" stroke-width="4" />
+    <rect x="180" y="162" width="54" height="54" rx="10" fill="#b8f2e6" stroke="#1f1a17" stroke-width="4" />
+    <rect x="132" y="230" width="86" height="96" rx="14" fill="#ff6b6b" stroke="#1f1a17" stroke-width="5" />
+
+    <circle cx="202" cy="278" r="6" fill="#1f1a17" />
+
+    <rect x="66" y="136" width="28" height="190" fill="#fffdf2" opacity="0.7" />
+    <rect x="252" y="136" width="28" height="190" fill="#fffdf2" opacity="0.7" />
+
+    <circle cx="76" cy="132" r="10" fill="#fffdf2" stroke="#1f1a17" stroke-width="3" />
+    <circle cx="282" cy="132" r="10" fill="#f8e27c" stroke="#1f1a17" stroke-width="3" />
+  </g>
+</svg>

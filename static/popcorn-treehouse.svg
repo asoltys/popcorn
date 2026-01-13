@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="320" viewBox="0 0 440 320" role="img" aria-label="Popcorn treehouse with zipline">
+  <rect width="440" height="320" fill="none" />
+  <g transform="translate(20 20)">
+    <line x1="10" y1="40" x2="360" y2="110" stroke="#1f1a17" stroke-width="6" stroke-linecap="round" />
+    <line x1="10" y1="40" x2="360" y2="110" stroke="#4ecdc4" stroke-width="4" stroke-linecap="round" />
+    <circle cx="60" cy="50" r="10" fill="#f8e27c" stroke="#1f1a17" stroke-width="3" />
+
+    <circle cx="260" cy="50" r="26" fill="#f8e27c" stroke="#1f1a17" stroke-width="4" />
+    <circle cx="300" cy="40" r="24" fill="#fffdf2" stroke="#1f1a17" stroke-width="4" />
+    <circle cx="336" cy="58" r="26" fill="#ffeab0" stroke="#1f1a17" stroke-width="4" />
+    <circle cx="312" cy="84" r="24" fill="#fff6d9" stroke="#1f1a17" stroke-width="4" />
+
+    <rect x="260" y="96" width="120" height="90" rx="16" fill="#fffdf2" stroke="#1f1a17" stroke-width="5" />
+    <path d="M250 104l70-60 90 60" fill="#ff6b6b" stroke="#1f1a17" stroke-width="5" stroke-linejoin="round" />
+    <rect x="300" y="130" width="36" height="48" rx="8" fill="#ff6b6b" stroke="#1f1a17" stroke-width="4" />
+    <rect x="268" y="124" width="26" height="26" rx="6" fill="#b8f2e6" stroke="#1f1a17" stroke-width="4" />
+
+    <rect x="312" y="186" width="8" height="70" fill="#1f1a17" />
+    <rect x="322" y="186" width="8" height="70" fill="#1f1a17" />
+
+    <rect x="70" y="110" width="34" height="160" rx="14" fill="#f4a261" stroke="#1f1a17" stroke-width="5" />
+    <rect x="84" y="130" width="6" height="140" fill="#ffeab0" opacity="0.7" />
+
+    <circle cx="40" cy="140" r="12" fill="#fffdf2" stroke="#1f1a17" stroke-width="3" />
+    <circle cx="120" cy="150" r="12" fill="#f8e27c" stroke="#1f1a17" stroke-width="3" />
+    <circle cx="80" cy="180" r="10" fill="#ffeab0" stroke="#1f1a17" stroke-width="3" />
+  </g>
+</svg>

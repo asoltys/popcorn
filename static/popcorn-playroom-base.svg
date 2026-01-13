@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Popcorn playroom">
+  <rect width="1200" height="800" fill="#f9f2e6" />
+  <rect y="520" width="1200" height="280" fill="#efe1c8" />
+
+  <rect x="120" y="160" width="960" height="520" rx="48" fill="#fff8ea" stroke="#4b3b2f" stroke-width="6" />
+
+  <rect x="260" y="240" width="22" height="260" rx="10" fill="#4b3b2f" />
+  <rect x="460" y="240" width="22" height="260" rx="10" fill="#4b3b2f" />
+  <rect x="260" y="240" width="220" height="18" rx="8" fill="#ff6b6b" stroke="#4b3b2f" stroke-width="4" />
+
+  <path d="M740 250c0 120-60 180-110 260" fill="none" stroke="#4b3b2f" stroke-width="6" />
+  <path d="M740 250c0 120-60 180-110 260" fill="none" stroke="#6aa5b2" stroke-width="8" opacity="0.8" />
+  <path d="M780 250c0 120-60 180-110 260" fill="none" stroke="#4b3b2f" stroke-width="6" />
+  <path d="M780 250c0 120-60 180-110 260" fill="none" stroke="#7fb8c3" stroke-width="8" opacity="0.8" />
+
+  <rect x="200" y="520" width="220" height="24" rx="10" fill="#f4a261" stroke="#4b3b2f" stroke-width="4" />
+  <rect x="210" y="548" width="200" height="16" rx="8" fill="#ffdfb4" />
+
+  <rect x="820" y="320" width="200" height="260" rx="18" fill="#d7c4aa" stroke="#4b3b2f" stroke-width="5" />
+  <circle cx="850" cy="360" r="10" fill="#c68f5a" stroke="#4b3b2f" stroke-width="3" />
+  <circle cx="910" cy="420" r="10" fill="#c68f5a" stroke="#4b3b2f" stroke-width="3" />
+  <circle cx="960" cy="380" r="10" fill="#c68f5a" stroke="#4b3b2f" stroke-width="3" />
+  <circle cx="980" cy="460" r="10" fill="#c68f5a" stroke="#4b3b2f" stroke-width="3" />
+  <circle cx="880" cy="500" r="10" fill="#c68f5a" stroke="#4b3b2f" stroke-width="3" />
+
+  <circle cx="330" cy="430" r="26" fill="#fff2c6" stroke="#4b3b2f" stroke-width="4" />
+  <circle cx="380" cy="400" r="22" fill="#ffeab0" stroke="#4b3b2f" stroke-width="4" />
+  <circle cx="440" cy="430" r="26" fill="#fff4d4" stroke="#4b3b2f" stroke-width="4" />
+  <circle cx="720" cy="440" r="26" fill="#fff2c6" stroke="#4b3b2f" stroke-width="4" />
+</svg>

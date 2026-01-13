@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="240" viewBox="0 0 260 240" role="img" aria-label="Popcorn chicken">
+  <rect width="260" height="240" fill="none" />
+  <g transform="translate(40 28)">
+    <circle cx="40" cy="30" r="16" fill="#f8e27c" stroke="#1f1a17" stroke-width="3" />
+    <circle cx="68" cy="22" r="14" fill="#fffdf2" stroke="#1f1a17" stroke-width="3" />
+    <circle cx="92" cy="34" r="16" fill="#ffeab0" stroke="#1f1a17" stroke-width="3" />
+    <circle cx="116" cy="24" r="12" fill="#fff6d9" stroke="#1f1a17" stroke-width="3" />
+
+    <ellipse cx="96" cy="90" rx="64" ry="48" fill="#fffdf2" stroke="#1f1a17" stroke-width="4" />
+    <circle cx="118" cy="78" r="26" fill="#fffdf2" stroke="#1f1a17" stroke-width="4" />
+
+    <circle cx="110" cy="72" r="4" fill="#1f1a17" />
+    <circle cx="126" cy="72" r="4" fill="#1f1a17" />
+    <path d="M118 80l12 6-12 6z" fill="#f4a261" stroke="#1f1a17" stroke-width="3" stroke-linejoin="round" />
+
+    <path d="M134 60c10-8 16-6 18-16" fill="none" stroke="#ff6b6b" stroke-width="4" stroke-linecap="round" />
+
+    <path d="M44 94l-20 10" stroke="#1f1a17" stroke-width="4" stroke-linecap="round" />
+    <path d="M44 104l-20 10" stroke="#1f1a17" stroke-width="4" stroke-linecap="round" />
+
+    <rect x="68" y="128" width="12" height="28" rx="5" fill="#ff6b6b" stroke="#1f1a17" stroke-width="3" />
+    <rect x="110" y="128" width="12" height="28" rx="5" fill="#ff6b6b" stroke="#1f1a17" stroke-width="3" />
+  </g>
+</svg>

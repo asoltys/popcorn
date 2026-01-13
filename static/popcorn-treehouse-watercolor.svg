@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Watercolor popcorn treehouse with zipline">
+  <defs>
+    <filter id="soften" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.03" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="#fff7e7" />
+  <rect width="1200" height="800" filter="url(#paper)" opacity="0.6" />
+
+  <g opacity="0.9">
+    <path d="M0 560c220-80 420-70 640-10 160 44 310 60 560 20v230H0z" fill="#e6f4ea" />
+    <path d="M0 600c180-60 380-40 540 20 180 70 380 90 660 40v180H0z" fill="#d6ece6" opacity="0.7" />
+  </g>
+
+  <g opacity="0.9">
+    <path d="M220 610c10-130 30-240 70-320 50-98 130-170 230-190 160-30 300 30 380 150 70 104 90 230 80 360z" fill="#b8d9c4" opacity="0.35" />
+  </g>
+
+  <g>
+    <path d="M380 640c10-120 20-220 40-300 30-108 80-180 150-210 30-12 56-12 80 0 80 44 120 150 140 230 24 98 28 190 20 280z" fill="#c98b5a" opacity="0.88" />
+    <path d="M430 640c6-120 18-220 34-280 16-60 46-120 94-140 18-8 36-8 54 0 54 26 84 94 100 160 16 70 18 160 14 260z" fill="#b97746" opacity="0.4" />
+  </g>
+
+  <g opacity="0.88">
+    <circle cx="520" cy="210" r="120" fill="#b6d9a8" />
+    <circle cx="640" cy="180" r="110" fill="#a9d4b5" />
+    <circle cx="760" cy="220" r="120" fill="#b6d9a8" />
+    <circle cx="600" cy="300" r="110" fill="#c2e2b6" />
+    <circle cx="720" cy="300" r="100" fill="#bcdcab" />
+  </g>
+
+  <g opacity="0.85">
+    <circle cx="520" cy="210" r="110" fill="#fff1c6" />
+    <circle cx="640" cy="180" r="100" fill="#ffeab0" />
+    <circle cx="760" cy="220" r="110" fill="#fff4d4" />
+  </g>
+
+  <g opacity="0.9">
+    <rect x="620" y="340" width="260" height="190" rx="30" fill="#e9d2a7" />
+    <rect x="650" y="370" width="60" height="80" rx="16" fill="#b8d4ef" opacity="0.8" />
+    <rect x="740" y="390" width="80" height="120" rx="18" fill="#d48b76" opacity="0.9" />
+    <path d="M600 360l150-120 190 120" fill="#d5827c" opacity="0.9" />
+    <path d="M600 360l150-120 190 120" fill="#c46b6b" opacity="0.5" filter="url(#soften)" />
+  </g>
+
+  <g>
+    <line x1="110" y1="220" x2="620" y2="360" stroke="#88c7d6" stroke-width="8" stroke-linecap="round" opacity="0.7" />
+    <line x1="110" y1="220" x2="620" y2="360" stroke="#6aa5b2" stroke-width="4" stroke-linecap="round" opacity="0.6" />
+    <circle cx="170" cy="240" r="14" fill="#fff4d4" opacity="0.8" />
+  </g>
+
+  <g filter="url(#soften)" opacity="0.5">
+    <circle cx="680" cy="210" r="130" fill="#c2e2b6" />
+    <circle cx="760" cy="230" r="120" fill="#b6d9a8" />
+  </g>
+</svg>
